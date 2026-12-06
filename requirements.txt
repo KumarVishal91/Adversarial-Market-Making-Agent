@@ -1,0 +1,2 @@
+# Runtime has zero third-party dependencies (stdlib only). Test tooling pinned:
+pytest==8.3.3
